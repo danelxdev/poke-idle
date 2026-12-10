@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pokeidlegame.com"><b>▶ Jugar gratis en pokeidlegame.com</b></a> · <a href="README.en.md">English</a>
+  <a href="https://pokeidlegame.com"><b>▶ Jugar gratis en pokeidlegame.com</b></a> · <a href="https://x.com/dnlxdev">X (@dnlxdev)</a> · <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
@@ -236,7 +236,7 @@ Al empezar, una guía paso a paso te enseña el combate, las monedas, subir de n
 
 ## Apoyar el proyecto
 
-Si te gusta, puedes invitarme a un café en [Ko-fi](https://ko-fi.com/danelalonso): hay botones en la pantalla de inicio y en Ajustes.
+Si te gusta, puedes invitarme a un café en [Ko-fi](https://ko-fi.com/danelalonso) y seguir las novedades en [X (@dnlxdev)](https://x.com/dnlxdev): hay botones en la pantalla de inicio y en Ajustes.
 
 ## Para volver cada día
 

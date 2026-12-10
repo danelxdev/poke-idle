@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pokeidlegame.com"><b>▶ Play free at pokeidlegame.com</b></a> · <a href="README.md">Español</a>
+  <a href="https://pokeidlegame.com"><b>▶ Play free at pokeidlegame.com</b></a> · <a href="https://x.com/dnlxdev">X (@dnlxdev)</a> · <a href="README.md">Español</a>
 </p>
 
 <p align="center">
