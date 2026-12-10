@@ -37,6 +37,10 @@ A browser idle game for Pokémon fans, with a ticket-based gacha. It is a non-pr
 - **Original procedural music** in three styles (Warm, Retro 8-bit, Dreamy), 20 tracks unlocked by playing and a **music room** to listen to them or pin one, separate volumes (master, music, effects, combat), shuffle mode, mute-in-background and **sound captions** for accessibility.
 - A tutorial, offline mode and local notifications.
 
+## Support the project
+
+If you enjoy it, you can buy me a coffee on [Ko-fi](https://ko-fi.com/danelalonso) and follow the news on [X (@dnlxdev)](https://x.com/dnlxdev): there are buttons on the title screen and in Settings.
+
 ## Credits
 
 Sprites: [PMD SpriteCollab](https://github.com/PMDCollab/SpriteCollab) (CC BY-NC 4.0, see `CREDITS.md`). Scenes and icons adapted from pokesurvivor (MIT, see `LICENSE-POKESURVIVOR.txt`). Pokémon © Nintendo / Creatures / GAME FREAK. Unofficial fan game, not affiliated with or endorsed by Nintendo, The Pokémon Company, Creatures or GAME FREAK.
